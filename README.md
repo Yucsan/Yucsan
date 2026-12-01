@@ -38,7 +38,7 @@ During my internship I contributed to **Bildding**, a platform connecting people
 - [Vetta](https://github.com/Yucsan/vetta_showcase): pet food and medicine safety web app prototype · 🏆 3rd prize, Techstars Startup Weekend Sevilla 2026
 - [Bildding](https://github.com/Yucsan/bildding_demo): home renovation marketplace connecting clients with verified professionals
 - Mapgenda: personalised tourism app with its own API · [Android app](https://github.com/Yucsan/Android_Mapgenda) · [Spring Boot backend](https://github.com/Yucsan/Mapgenda_Backend)
-- Weather App: [Angular + Node.js/Express, layered](https://github.com/Yucsan/Angular_tiempo_Almeria) → [migrated to Hexagonal Architecture](https://github.com/Yucsan/Hexagonal-n1)
+- Weather App: [Angular + Node.js/Express, layered](https://github.com/Yucsan/weather-app-angular) → [migrated to Hexagonal Architecture](https://github.com/Yucsan/weather-app-backend-hexagonal)
 
 ### 📱 Mobile
 - [Diet App](https://github.com/Yucsan/android_dietas): Jetpack Compose and Room; recursive food composition with automatic calorie calculation
