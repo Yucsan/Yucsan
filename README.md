@@ -45,6 +45,7 @@ During my internship I contributed to **Bildding**, a platform connecting people
 - [Music Player](https://github.com/Yucsan/android_musica): Kotlin player using the Jamendo REST API, background playback and playlists
 
 ### 🎨 Web
+- [Los Cuadros de Rita](https://github.com/Yucsan/PHP_Web_Tienda_Rita): online store for an artist, built with PHP, MySQL and Bootstrap
 - [Rick & Morty Game](https://github.com/Yucsan/Js_RickMorty): interactive browser game built with JavaScript and jQuery UI
 
 ### 📚 More
