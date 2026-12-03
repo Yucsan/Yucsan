@@ -1,14 +1,24 @@
 <img src="portada.jpg" alt="Fernando Yucsan Chang Cam - Software Developer | AI & Big Data" width="100%">
 
+🇪🇸 [Leer en español](README.es.md)
+
 # Hi there 👋 I'm Fernando
 
 ### Software Developer | AI & Big Data
 
-Software developer specialized in **AI & Big Data**, with a background in web and mobile development and graphic design. I build end-to-end applications and apply Machine Learning, Deep Learning and graph databases to real problems.
+Software developer with a Higher Technician Degree in Cross-Platform Application Development and a Specialisation Course in **Artificial Intelligence & Big Data**. My background in graphic design means I care about the code as much as the experience of the people using the product.
 
-During my internship I contributed to **Bildding**, a platform connecting people with construction services. I am currently developing a personal project that applies graph theory to **airline route optimization**.
+I build full-stack applications: Java/Spring Boot on the backend, React or Angular on the frontend, Kotlin, Flutter, React Native or Ionic for mobile. On the AI side I work with Python: RAG systems with local models, neural networks with TensorFlow/Keras and graph databases with Neo4j.
 
-📍 Seville, Spain · 🌐 Spanish (native) · English (advanced, available for interviews)
+🏆 At Techstars Startup Weekend Sevilla 2026 I was the sole developer on team **Vetta**. I built the prototype, a pet food and medicine safety web app that won **3rd prize**.
+
+During my internship I contributed to **Bildding**, a platform connecting homeowners with construction professionals.
+
+I currently work on independent projects. The latest is **DocuBot**, an AI assistant that answers questions about Spanish labour law from its document collection. It cites the document and page behind each answer, says so when the information is not in its sources, and runs fully locally without sending data to external services.
+
+📍 Seville · open to relocating to London, Germany or the Netherlands<br>
+🌐 Spanish (native) · English (fluent)<br>
+💼 Looking for junior AI/ML, data or software development roles
 
 ---
 
@@ -16,7 +26,7 @@ During my internship I contributed to **Bildding**, a platform connecting people
 **Python** · **TensorFlow/Keras** · **Scikit-learn** · **Neo4j (Cypher)** · **Apache Spark** · **Hadoop** · **MongoDB** · NumPy · Pandas · Matplotlib
 
 ## 💻 Development
-**Java** · **Spring Boot** · **Kotlin** · **React** · **Angular** · TypeScript · JavaScript · Ionic · Jetpack Compose · PostgreSQL · MySQL · Oracle · REST APIs · OAuth/JWT
+**Java** · **Spring Boot** · **Kotlin** · **React** · **Angular** · TypeScript · JavaScript · Ionic · Flutter · React Native · Jetpack Compose · PostgreSQL · MySQL · Oracle · REST APIs · OAuth/JWT
 
 ## ⚙️ Tools & Deployment
 **Docker** · **Docker Compose** · **Git/GitHub** · **n8n**
