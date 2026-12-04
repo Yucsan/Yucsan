@@ -1,4 +1,7 @@
-<img src="portada.jpg" alt="Fernando Yucsan Chang Cam - Software Developer | AI & Big Data" width="100%">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/portada-v1-movil.svg">
+  <img src="./assets/portada-v1-escritorio.svg" alt="Fernando Yucsan Chang Cam - Software Developer | AI & Big Data" width="100%">
+</picture>
 
 🇪🇸 [Leer en español](README.es.md)
 
